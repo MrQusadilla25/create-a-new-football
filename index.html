@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create A Soccer Ball</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="ball-view">
+            <!-- 3D Soccer Ball will be rendered here -->
+            <h1>Soccer Ball Preview</h1>
+        </div>
+        <div class="editor-panel">
+            <!-- Tabs for editing patterns, colors, etc. -->
+            <h2>Editor Panel</h2>
+            <div class="tabs">
+                <button class="tab-button active" data-tab="patterns">Patterns</button>
+                <button class="tab-button" data-tab="colors">Colors</button>
+                <button class="tab-button" data-tab="background">Background</button>
+            </div>
+            <div class="tab-content" id="patterns">
+                <!-- Pattern options -->
+                <h3>Patterns</h3>
+                <p>Choose your pattern here.</p>
+            </div>
+            <div class="tab-content" id="colors">
+                <!-- Color options -->
+                <h3>Colors</h3>
+                <p>Select your colors.</p>
+            </div>
+            <div class="tab-content" id="background">
+                <!-- Background options -->
+                <h3>Background</h3>
+                <p>Change the background.</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
